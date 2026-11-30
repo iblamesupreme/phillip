@@ -53,7 +53,10 @@ export function Counter({
   }, [hasStarted, end, duration]);
 
   return (
-    <span ref={ref} className="font-mono tabular-nums text-4xl font-bold">
+    <span
+      ref={ref}
+      className="font-mono tabular-nums text-4xl font-bold text-blue-500"
+    >
       {count.toLocaleString()}
       {suffix && <span>{suffix}</span>}
     </span>

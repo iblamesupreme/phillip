@@ -1,8 +1,9 @@
 import { Separator } from "@heroui/react";
-import Company from "./components/company/company";
-import Hero from "./components/hero/hero";
-import Nav from "./components/nav/nav";
-import Services from "./components/services/services";
+import Company from "./_components/company/company";
+import Hero from "./_components/hero/hero";
+import Nav from "./_components/nav/nav";
+import Services from "./_components/services/services";
+import { FAQ } from "./_components/faq/faq";
 
 export default function Home() {
   return (
@@ -12,6 +13,8 @@ export default function Home() {
       <Company />
       <Separator />
       <Services />
+      <Separator />
+      <FAQ />
     </>
   );
 }

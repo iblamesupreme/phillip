@@ -1,0 +1,27 @@
+.nav {
+  background-color: transparent;
+  animation: fadeIn linear both;
+  animation-timeline: scroll(root);
+  animation-range: 0px 92px;
+}
+
+.navItem {
+  animation: fadeInText linear both;
+  animation-timeline: scroll(root);
+  animation-range: 0px 92px;
+  color: var(--color-white);
+}
+
+@keyframes fadeIn {
+  to {
+    background-color: var(--color-neutral-50);
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+}
+
+@keyframes fadeInText {
+  to {
+    color: var(--surface-foreground);
+  }
+}

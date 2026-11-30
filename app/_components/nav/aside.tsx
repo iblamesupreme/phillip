@@ -5,6 +5,7 @@ import { Button } from "@heroui/react/button";
 import { Card } from "@heroui/react/card";
 import { Link } from "@heroui/react/link";
 import { useState, useEffect } from "react";
+import styles from "./nav.module.css";
 
 export default function Aside() {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,7 +30,7 @@ export default function Aside() {
         className="bg-transparent md:hidden"
         onClick={() => setIsOpen(!isOpen)}
       >
-        <Bars width={24} height={24} />
+        <Bars width={24} height={24} className={styles.navItem} />
       </Button>
       <Card
         className={
@@ -43,15 +44,28 @@ export default function Aside() {
           onClick={() => setIsOpen(!isOpen)}
           className="bg-transparent"
         >
-          <Xmark width={24} height={24} />
+          <Xmark width={24} height={24} className="text-foreground" />
         </Button>
         <Card.Header>
           <Card.Description className="flex flex-col items-end gap-8 me-3 text-right text-2xl">
-            <Link href="/">Start</Link>
-            <Link href="/">Unternehmen</Link>
-            <Link href="/">Services</Link>
-            <Link href="/">Blog</Link>
-            <Link href="/">Kontakt</Link>
+            <Link href="/#" onClick={() => setIsOpen(!isOpen)}>
+              Start
+            </Link>
+            <Link href="/#company" onClick={() => setIsOpen(!isOpen)}>
+              Unternehmen
+            </Link>
+            <Link href="/#services" onClick={() => setIsOpen(!isOpen)}>
+              Services
+            </Link>
+            <Link href="/#faq" onClick={() => setIsOpen(!isOpen)}>
+              FAQ
+            </Link>
+            <Link href="/" onClick={() => setIsOpen(!isOpen)}>
+              Blog
+            </Link>
+            <Link href="/" onClick={() => setIsOpen(!isOpen)}>
+              Kontakt
+            </Link>
           </Card.Description>
         </Card.Header>
       </Card>

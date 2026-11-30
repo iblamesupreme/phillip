@@ -1,9 +1,8 @@
 @import "tailwindcss";
-@import "tailwindcss";
 @import "@heroui/styles";
 
 :root {
-  --background: #ffffff;
+  --background: var(--color-neutral-50);
   --foreground: #171717;
   scroll-behavior: smooth;
   scroll-padding-top: 94px;

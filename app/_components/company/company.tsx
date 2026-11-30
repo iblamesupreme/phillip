@@ -6,8 +6,8 @@ export default function Company() {
   return (
     <div className="flex justify-center px-8 py-16" id="company">
       <div className="max-w-7xl w-full">
-        <h1 className="font-bold text-4xl mb-4">Unser Unternehmen</h1>
-        <div className="flex flex-col md:flex-row gap-10">
+        <h1 className="font-bold text-4xl mb-6">Unser Unternehmen</h1>
+        <div className="flex flex-col md:flex-row gap-6">
           <Surface className="flex flex-col gap-4 p-6 rounded-4xl text-nowrap justify-center">
             <div className="flex flex-row gap-2">
               <Avatar size="md">
@@ -64,17 +64,17 @@ export default function Company() {
             <div className="flex flex-row justify-around">
               <div className="flex flex-col text-center">
                 <Counter end={420} />
-                <span className="text-sm">Zufriedene Kunden</span>
+                <span className="text-xs">Zufriedene Kunden</span>
               </div>
               <Separator orientation="vertical" />
               <div className="flex flex-col text-center">
                 <Counter end={14} suffix="+" />
-                <span className="text-sm">Jahre Erfahrung</span>
+                <span className="text-xs">Jahre Erfahrung</span>
               </div>
               <Separator orientation="vertical" />
               <div className="flex flex-col text-center">
-                <Counter end={30} suffix=" Min." />
-                <span className="text-sm">Antwortzeit</span>
+                <Counter end={30} />
+                <span className="text-xs">Min. Antwortzeit</span>
               </div>
             </div>
           </div>
