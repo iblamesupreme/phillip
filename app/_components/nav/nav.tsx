@@ -23,8 +23,8 @@ export default function Nav() {
             loading="eager"
             className="me-4"
           />
-          <span className={styles.navItem + " font-bold text-lg sm:text-2xl"}>
-            Lorem Ipsum
+          <span className={styles.navItem + " font-bold text-sm sm:text-lg"}>
+            lohnabrechnung24.at
           </span>
           <span className="flex-1" />
           <div className="hidden md:flex gap-4">

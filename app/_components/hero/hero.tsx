@@ -7,7 +7,7 @@ export default function Hero() {
     <main
       className={
         styles.hero +
-        " w-full h-dvh font-sans flex flex-col items-center justify-center px-8 mb-16"
+        " w-full h-dvh font-sans flex flex-col items-center justify-center px-8 mb-16 font-sans"
       }
     >
       <div className="w-full max-w-7xl flex flex-col justify-center">
