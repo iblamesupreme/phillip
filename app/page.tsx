@@ -5,6 +5,7 @@ import Nav from "./_components/nav/nav";
 import Services from "./_components/services/services";
 import { FAQ } from "./_components/faq/faq";
 import Footer from "./_components/footer/footer";
+import CTA from "./_components/cta/cta";
 
 export default function Home() {
   return (
@@ -16,6 +17,8 @@ export default function Home() {
       <Services />
       <Separator />
       <FAQ />
+      <Separator />
+      <CTA />
       <Separator />
       <Footer />
     </>
