@@ -36,7 +36,7 @@ const items = [
 
 export function FAQ() {
   return (
-    <div className="flex justify-center px-8 py-16 font-sans" id="faq">
+    <section className="flex justify-center px-8 py-16 font-sans" id="faq">
       <div className="max-w-7xl w-full">
         <h1 className="font-bold text-4xl mb-6">Häufig gestellte Fragen</h1>
         <Accordion className="w-full">
@@ -59,6 +59,6 @@ export function FAQ() {
           ))}
         </Accordion>
       </div>
-    </div>
+    </section>
   );
 }

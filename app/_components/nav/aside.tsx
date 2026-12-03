@@ -23,7 +23,7 @@ export default function Aside() {
   }, [isOpen]);
 
   return (
-    <div>
+    <nav>
       <Button
         isIconOnly
         aria-label="Navigation öffnen"
@@ -63,12 +63,12 @@ export default function Aside() {
             <Link href="/" onClick={() => setIsOpen(!isOpen)}>
               Blog
             </Link>
-            <Link href="/" onClick={() => setIsOpen(!isOpen)}>
+            <Link href="/#contact" onClick={() => setIsOpen(!isOpen)}>
               Kontakt
             </Link>
           </Card.Description>
         </Card.Header>
       </Card>
-    </div>
+    </nav>
   );
 }

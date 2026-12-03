@@ -3,7 +3,7 @@ import Background from "./background";
 
 export default function CTA() {
   return (
-    <div className="bg-blue-500 px-8 py-12 relative overflow-hidden font-sans">
+    <section className="bg-blue-500 px-8 py-12 relative overflow-hidden font-sans">
       <Background />
       <div className="container mx-auto text-center">
         <h2 className="text-3xl font-bold text-white mb-4 max-w-2xl mx-auto font-mono text-white">
@@ -17,6 +17,6 @@ export default function CTA() {
         </p>
         <Button variant="secondary">Jetzt kontaktieren</Button>
       </div>
-    </div>
+    </section>
   );
 }

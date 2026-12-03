@@ -4,7 +4,7 @@ import { CircleDollar, Book, Persons } from "@gravity-ui/icons";
 
 export default function Services() {
   return (
-    <div className="flex justify-center px-8 py-16 font-sans" id="services">
+    <section className="flex justify-center px-8 py-16 font-sans" id="services">
       <div className="max-w-7xl w-full">
         <h1 className="text-4xl font-bold mb-6">Unsere Services</h1>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 h-fit">
@@ -64,6 +64,6 @@ export default function Services() {
           </Card>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

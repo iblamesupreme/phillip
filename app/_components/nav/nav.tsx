@@ -43,7 +43,7 @@ export default function Nav() {
             <Link className={styles.navItem} href="/">
               Blog
             </Link>
-            <Link className={styles.navItem} href="/">
+            <Link className={styles.navItem} href="/#contact">
               Kontakt
             </Link>
           </div>

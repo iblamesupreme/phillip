@@ -4,10 +4,10 @@ import styles from "./hero.module.css";
 
 export default function Hero() {
   return (
-    <main
+    <section
       className={
         styles.hero +
-        " w-full h-dvh font-sans flex flex-col items-center justify-center px-8 mb-16 font-sans"
+        " w-full h-dvh flex flex-col items-center justify-center px-8 mb-16 font-sans"
       }
     >
       <div className="w-full max-w-7xl flex flex-col justify-center">
@@ -53,6 +53,6 @@ export default function Hero() {
           </svg>
         </div>
       </a>
-    </main>
+    </section>
   );
 }

@@ -5,7 +5,7 @@ export default function Footer() {
   const currentYear = date.getFullYear().toString();
 
   return (
-    <div
+    <footer
       className="flex justify-center px-8 py-16 bg-black text-white font-sans"
       id="footer"
     >
@@ -21,14 +21,16 @@ export default function Footer() {
             <span>Mo bis Fr: 9:00 - 17:00</span>
           </div>
           <div className="font-bold lg:text-center w-full mb-4">
-            <Link href="/#">&copy; {currentYear} lohnabrechnung24.at</Link>
+            <Link href="/#" className="text-white">
+              &copy; {currentYear} lohnabrechnung24.at
+            </Link>
           </div>
           <div className="flex flex-col lg:items-end w-full">
-            <Link>AGB</Link>
-            <Link>Datenschutz</Link>
+            <Link className="text-white">AGB</Link>
+            <Link className="text-white">Datenschutz</Link>
           </div>
         </div>
       </div>
-    </div>
+    </footer>
   );
 }

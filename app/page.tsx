@@ -6,20 +6,25 @@ import Services from "./_components/services/services";
 import { FAQ } from "./_components/faq/faq";
 import Footer from "./_components/footer/footer";
 import CTA from "./_components/cta/cta";
+import Contact from "./_components/contact/contact";
 
 export default function Home() {
   return (
     <>
       <Nav />
-      <Hero />
-      <Company />
-      <Separator />
-      <Services />
-      <Separator />
-      <FAQ />
-      <Separator />
-      <CTA />
-      <Separator />
+      <main>
+        <Hero />
+        <Company />
+        <Separator />
+        <Services />
+        <Separator />
+        <Contact />
+        <Separator />
+        <FAQ />
+        <Separator />
+        <CTA />
+        <Separator />
+      </main>
       <Footer />
     </>
   );
