@@ -15,7 +15,6 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <EmailTemplate name={""} email={""} phone={""} message={""} />
         <Company />
         <Separator />
         <Services />
