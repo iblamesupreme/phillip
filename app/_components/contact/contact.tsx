@@ -1,12 +1,4 @@
 "use client";
-import { Form } from "@heroui/react/form";
-import { InputGroup } from "@heroui/react/input-group";
-import { Label } from "@heroui/react/label";
-import { TextField } from "@heroui/react/textfield";
-import { Person, Envelope, PencilToSquare } from "@gravity-ui/icons";
-import { Surface } from "@heroui/react/surface";
-import { Button } from "@heroui/react/button";
-import Turnstile, { useTurnstile } from "react-turnstile";
 import FormComponent from "./form";
 
 export default function Contact() {
@@ -28,12 +20,12 @@ export default function Contact() {
               />
             </div>
             <div className="text-lg font-semibold flex flex-col">
-              <div className="flex flex-row w-full justify-between mb-4">
-                <div className="flex flex-col">
+              <div className="flex flex-col lg:flex-row w-full justify-between">
+                <div className="flex flex-col mb-4">
                   <span>Am Hof 5/10</span>
                   <span>1010 Wien</span>
-                </div>{" "}
-                <div className="flex flex-col text-end">
+                </div>
+                <div className="flex flex-col lg:text-end mb-4">
                   <span>+43 123 45678910</span>
                   <span>office@lohnabrechnung24.at</span>
                 </div>

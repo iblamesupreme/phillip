@@ -4,7 +4,7 @@ import { Counter } from "./counter";
 
 export default function Company() {
   return (
-    <section className="flex justify-center px-4 py-16 font-sans" id="company">
+    <section className="flex justify-center px-8 py-16 font-sans" id="company">
       <div className="max-w-7xl w-full">
         <h1 className="font-bold text-4xl mb-6">Unser Unternehmen</h1>
         <div className="flex flex-col md:flex-row gap-6">
@@ -62,17 +62,17 @@ export default function Company() {
               sanctus est Lorem ipsum dolor sit amet.
             </p>
             <div className="flex flex-row justify-around">
-              <div className="flex flex-col text-center">
+              <div className="flex flex-col text-center mx-2">
                 <Counter end={420} />
                 <span className="text-xs">Zufriedene Kunden</span>
               </div>
               <Separator orientation="vertical" />
-              <div className="flex flex-col text-center">
+              <div className="flex flex-col text-center mx-2">
                 <Counter end={14} suffix="+" />
                 <span className="text-xs">Jahre Erfahrung</span>
               </div>
               <Separator orientation="vertical" />
-              <div className="flex flex-col text-center">
+              <div className="flex flex-col text-center mx-2">
                 <Counter end={30} />
                 <span className="text-xs">Min. Antwortzeit</span>
               </div>

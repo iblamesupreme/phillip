@@ -10,7 +10,7 @@ export default function Footer() {
       id="footer"
     >
       <div className="max-w-7xl w-full">
-        <div className="flex flex-col lg:flex-row justify-between items-center">
+        <div className="flex flex-col w-full text-end lg:text-start lg:flex-row lg;justify-between items-center">
           <div className="flex-col flex w-full">
             <span>Am Hof 5/10</span>
             <span className="mb-4">1010 Wien</span>
@@ -25,7 +25,7 @@ export default function Footer() {
               &copy; {currentYear} lohnabrechnung24.at
             </Link>
           </div>
-          <div className="flex flex-col lg:items-end w-full">
+          <div className="flex flex-col items-end lg:items-end w-full">
             <Link className="text-white">AGB</Link>
             <Link className="text-white">Datenschutz</Link>
           </div>

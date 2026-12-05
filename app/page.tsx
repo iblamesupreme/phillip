@@ -7,6 +7,7 @@ import { FAQ } from "./_components/faq/faq";
 import Footer from "./_components/footer/footer";
 import CTA from "./_components/cta/cta";
 import Contact from "./_components/contact/contact";
+import EmailTemplate from "./_components/contact/email-template";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
+        <EmailTemplate name={""} email={""} phone={""} message={""} />
         <Company />
         <Separator />
         <Services />
